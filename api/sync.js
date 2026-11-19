@@ -216,9 +216,15 @@ module.exports = async function handler(req, res){
       else warnings.push('"' + it.name + '" has no Thesis document, so its thesis was left as it was.');
     });
 
-    /* monday returns an empty list when several doc ids are asked for at once,
-       so the docs are fetched one at a time. */
-    for(const job of docJobs){
+    /* monday returns an empty list when several doc ids are asked for in one
+       query, so each document needs its own request. They are run a few at a
+       time rather than one after another: serial was fine at six items and
+       timed the function out at thirty.                                   */
+    const CONCURRENCY = 6;
+    const DEADLINE = Date.now() + 40000;   /* inside maxDuration, with room */
+    let cursor = 0, ranOut = false;
+
+    async function readDoc(job){
       try {
         const html = docHtml(await docBlocks(job.docId, token));
         if(html) job.entry.thesis = html;
@@ -227,6 +233,22 @@ module.exports = async function handler(req, res){
         warnings.push('Could not read the Thesis document for "' + job.entry.name + '": ' + e.message);
       }
     }
+
+    async function worker(){
+      for(;;){
+        const n = cursor++;
+        if(n >= docJobs.length) return;
+        if(Date.now() > DEADLINE){ ranOut = true; return; }
+        await readDoc(docJobs[n]);
+      }
+    }
+
+    const lanes = Math.min(CONCURRENCY, docJobs.length);
+    const crew = [];
+    for(let k = 0; k < lanes; k++) crew.push(worker());
+    await Promise.all(crew);
+    if(ranOut) warnings.push("Ran out of time before every Thesis document was read. " +
+      "The items not reached kept the text they already had. Sync again to collect the rest.");
 
     res.status(200).json({
       ok: true,
