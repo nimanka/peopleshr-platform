@@ -1,6 +1,6 @@
 {
   "title": "PeoplesHR Platform",
-  "updated": "2026-11-19",
+  "updated": "2026-12-02",
   "packages": {
     "HR": "#3b6fd4",
     "Pay": "#c2701c",
@@ -82,7 +82,7 @@
       "id": "5029507352-2854697896",
       "t": "Employee Help Desk – HR Request & Service Management",
       "d": "One place to raise an HR request, with routing, SLAs and a visible trail.",
-      "s": "now",
+      "s": "later",
       "p": "Engagement",
       "pl": "Land",
       "detail": {
@@ -97,7 +97,7 @@
       "id": "5029507352-2854730893",
       "t": "Workflow - Workflow Notifications & Actions through Messaging Platforms",
       "d": "Approve and act on workflow tasks from WhatsApp, without entering PHR.",
-      "s": "now",
+      "s": "later",
       "p": "Utilities",
       "pl": "Land",
       "detail": {
@@ -125,9 +125,9 @@
     },
     {
       "id": "5029507352-2854664562",
-      "t": "PHR AI Harness – One Intelligent Interface for the Entire PHR Platform",
+      "t": "PHR Agentic Platform – One Intelligent Interface for the Entire PHR Platform",
       "d": "One conversational interface across the whole platform, not another module.",
-      "s": "now",
+      "s": "later",
       "p": "Utilities",
       "pl": "Expand",
       "detail": {
@@ -170,9 +170,9 @@
     },
     {
       "id": "5029507352-2851126507",
-      "t": "PH Timesheet report into report navigator",
+      "t": "[MTNA] - PH Timesheet report into report navigator",
       "d": "Added the fact that both modules should be supported",
-      "s": "now",
+      "s": "later",
       "p": "Time",
       "pl": "Expand",
       "pub": true,
@@ -185,9 +185,9 @@
     },
     {
       "id": "5029507352-2851205760",
-      "t": "Punches recerived within one minute",
+      "t": "[MTNA] Punches Within a Minute – Keep Punches to the Second and Resolve Same-Minute Punches",
       "d": "Solution is to accept with SS into clock inputs until the point of punch resolvement then proceed with only HH:MM.",
-      "s": "now",
+      "s": "later",
       "p": "Time",
       "pl": "Expand",
       "pub": true,
@@ -200,9 +200,9 @@
     },
     {
       "id": "5029507352-2868901662",
-      "t": "Changing Filters of Prior OT Applications",
+      "t": "[TNA] - Changing Filters of Prior OT Applications",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "Time",
       "pl": "Expand",
       "pub": true,
@@ -215,9 +215,9 @@
     },
     {
       "id": "5029507352-2851127571",
-      "t": "OT application by start end time instead of duration and order and concent",
+      "t": "[MTNA] - OT application by start end time instead of duration and order and concent",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "Time",
       "pl": "Land",
       "pub": true,
@@ -232,7 +232,7 @@
       "id": "5029507352-2834717719",
       "t": "[GN] Decimal Precision for Contribution Rates in Pay Items - Enhancement",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "Pay",
       "pl": "Land",
       "pub": true,
@@ -245,7 +245,7 @@
     },
     {
       "id": "5029507352-2858379160",
-      "t": "PH - Report Enhancement - 1601 C",
+      "t": "[PH] 1601-C Report Enhancement",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -292,7 +292,7 @@
       "id": "5029507352-2860292668",
       "t": "IA - Additional User Groups for Restricted HR Admin Access",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": true,
@@ -305,9 +305,9 @@
     },
     {
       "id": "5029507352-2883926316",
-      "t": "HRO: Report Export and Download options Automation-> Report Navigator Reports",
+      "t": "HRO: Preconfigured Report Export",
       "d": "selected",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": true,
@@ -335,7 +335,7 @@
     },
     {
       "id": "5029507352-2883926818",
-      "t": "HRO: General Monthly Tax Validation",
+      "t": "HRO: General Monthly Tax Validation Capability",
       "d": "Selected",
       "s": "now",
       "p": "HR",
@@ -350,7 +350,7 @@
     },
     {
       "id": "5029507352-2883764742",
-      "t": "HRO: Loan Module Improvements - Bulk Loan Settlement Functionality",
+      "t": "HRO: Loan Module Improvements – Bulk Loan Settlement Functionality",
       "d": "Selected. Try Lexi as the solution.",
       "s": "now",
       "p": "HR",
@@ -365,7 +365,7 @@
     },
     {
       "id": "5029507352-2883764770",
-      "t": "HRO: Loan Module Improvements - Provide a new option to rollback loan settlement.",
+      "t": "HRO: Provide a new option to rollback loan settlement.",
       "d": "Selected. Try Lexi as the solution.",
       "s": "now",
       "p": "HR",
@@ -380,7 +380,7 @@
     },
     {
       "id": "5029507352-2883966132",
-      "t": "HRO P1: Data Import – Employee & Master Data(EIM)",
+      "t": "HRO P1: EIM Field Bulk Modification - Existing Employees / New Employees",
       "d": "Selected. Try Lexi as the solution.",
       "s": "now",
       "p": "HR",
@@ -395,9 +395,9 @@
     },
     {
       "id": "5029507352-2884001921",
-      "t": "HRO P1: Data Import – Client File Mapping (Periodical Payroll Info)",
+      "t": "HRO P1: Data Import – Client File Mapping",
       "d": "Selected. Try Lexi as the solution.",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": true,
@@ -412,7 +412,7 @@
       "id": "5029507352-2883949121",
       "t": "HRO P1: Data Import – Payroll Profiles",
       "d": "Selected. Try Lexi as the solution.",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": true,
@@ -470,9 +470,9 @@
     },
     {
       "id": "5029507352-2862485535",
-      "t": "Disciplinary Module - PH specific Improvement Scoping",
+      "t": "[DMM] - Disciplinary Module Revamp - Addressing PH specific pain points ( Scoping Only)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Land",
       "pub": true,
@@ -605,7 +605,7 @@
     },
     {
       "id": "5029507352-2771737277",
-      "t": "Tech Dept - Use phr-component framework instead of Telerik component - Payroll Module (RND)",
+      "t": "Tech Dept - Use phr-component framework instead of Telerik component",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -637,7 +637,7 @@
       "id": "5029507352-2771751404",
       "t": "Tech Debt - CV Parser Implementation Guide and Configuration Support",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Upkeep",
       "pub": false,
@@ -740,7 +740,7 @@
     },
     {
       "id": "5029507352-2793385796",
-      "t": "QA - Test Automation -Automation module Improvements - Grievance/Disciplinary /Template Designer/Workflow",
+      "t": "QA - Test Automation -Automation Code Validation and Improvements - Grievance/Disciplinary /Template Designer/Workflow",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -755,7 +755,7 @@
     },
     {
       "id": "5029507352-2793774463",
-      "t": "QA - Test Automation -Automation module Improvements-Recruitment/On Demand Reports/Audit Manager/Report Scheduler",
+      "t": "QA - Test Automation -Automation code validation and Improvements-Recruitment/On Demand Reports/Audit Manager/Report Scheduler",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -800,7 +800,7 @@
     },
     {
       "id": "5029507352-2879477875",
-      "t": "Process & Innovation PoC",
+      "t": "QA -Process & Innovation PoC",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -815,7 +815,7 @@
     },
     {
       "id": "5029507352-2774932033",
-      "t": "[GN] PMS Revamp - Reverse Submission option enablement",
+      "t": "PMS Revamp - Reverse Submission option enablement",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -830,7 +830,7 @@
     },
     {
       "id": "5029507352-2868762987",
-      "t": "[GN] [PMS - Revamp - Link Employee Profile page to view employee-specific indicators",
+      "t": "PMS Revamp - Link Employee Profle page to the PMS Module",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -845,7 +845,7 @@
     },
     {
       "id": "5029507352-2898235282",
-      "t": "[GN] [PMS Revamp] - Enable automatic synchronization of employee status with the EIM module.",
+      "t": "PMS Revamp - Enable automatic synchronization of employee status with the EIM module.",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -860,7 +860,7 @@
     },
     {
       "id": "5029507352-2898236207",
-      "t": "[GN] PMS Revamp - Identified Usability Enhancements (From QA/Regression Testing)",
+      "t": "PMS Revamp - Identified Usability Enhancements (From QA/Regression Testing)",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -875,7 +875,7 @@
     },
     {
       "id": "5029507352-2771802280",
-      "t": "[GN] PMS Revamp - Calibration (basic bell curve)",
+      "t": "PMS Revamp - Calibration (basic bell curve)",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -890,7 +890,7 @@
     },
     {
       "id": "5029507352-2771789101",
-      "t": "[GN] PMS Revamp - Facilitate for enabling Client Specific Calculations",
+      "t": "PMS Revamp - Facilitate for enabling Client Specific Calculations",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -905,7 +905,7 @@
     },
     {
       "id": "5029507352-2796219709",
-      "t": "[GN] [PMM] - AI-Driven Talent Pool Generation in PMS (9-box)",
+      "t": "[PMM] - AI-Driven Talent Pool Generation in PMS",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -920,7 +920,7 @@
     },
     {
       "id": "5029507352-2771803552",
-      "t": "[GN] PMS Revamp - Goal Group Personalization option enablement",
+      "t": "PMS Revamp - Goal Group Personalization option enablement",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -935,7 +935,7 @@
     },
     {
       "id": "5029507352-2771802484",
-      "t": "[GN] PMS Revamp - Integration with existing T&D module",
+      "t": "PMS Revamp - Integration with existing T&D module",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -950,7 +950,7 @@
     },
     {
       "id": "5029507352-2771789420",
-      "t": "[GN] PMS Revamp - ELC Integration for recommendation execution (Transfer/Promotion)",
+      "t": "PMS Revamp - ELC Integration for recommendation execution (Transfer/Promotion/Payroll Increment)",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -965,7 +965,7 @@
     },
     {
       "id": "5029507352-2774887141",
-      "t": "[GN] PMS Revamp - Enable MRA (360) Evaluation (With external feedback capturing option)",
+      "t": "PMS Revamp - Enable MRA (360) Evaluation",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -980,9 +980,9 @@
     },
     {
       "id": "5029507352-2774667595",
-      "t": "[GN] [PMS] - PMS New Module - Mobile Enablement (Forms based on priority)",
+      "t": "[PMS] - PMS New Module - Phase 1.1 Developments",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": false,
@@ -995,7 +995,7 @@
     },
     {
       "id": "5029507352-2771788917",
-      "t": "[GN] PMS Revamp - Enable Personal Improvement Plan (PIP)",
+      "t": "PMS Revamp - Enable Personal Improvement Plan (PIP)",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -1010,9 +1010,9 @@
     },
     {
       "id": "5029507352-2771798880",
-      "t": "[GN] PMS Revamp - Excell Uploads Option Enablement",
+      "t": "PMS Revamp - Excell Uploads Option Enablement",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": false,
@@ -1025,9 +1025,9 @@
     },
     {
       "id": "5029507352-2771789158",
-      "t": "[GN] PMS Revamp - Providing Data Views for OnDemand Reporting tool (with data security restrictions)",
+      "t": "PMS Revamp - Providing Data Views for OnDemand Reporting tool",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": false,
@@ -1040,9 +1040,9 @@
     },
     {
       "id": "5029507352-2884391017",
-      "t": "LCNC - Existing module usability improvement",
+      "t": "[LCNC] - Existing module usability improvement",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Defend",
       "pub": false,
@@ -1055,7 +1055,7 @@
     },
     {
       "id": "5029507352-2910332718",
-      "t": "PH - Payroll Summary Report",
+      "t": "[PH] Payroll Summary Report per Period",
       "d": "",
       "s": "now",
       "p": "Pay",
@@ -1070,9 +1070,9 @@
     },
     {
       "id": "5029507352-2903215998",
-      "t": "MTNA P2 - Shifts under 100% weightage",
+      "t": "MTNA Phase 2 - Shifts under 100% weightage",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1085,9 +1085,9 @@
     },
     {
       "id": "5029507352-2903216075",
-      "t": "MTNA P2 - Base attendance reports",
+      "t": "MTNA Phase 2 - Attendance base reports",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1100,9 +1100,9 @@
     },
     {
       "id": "5029507352-2903216149",
-      "t": "MTNA P2 - Attendance remaining widgets",
+      "t": "MTNA Phase 2 - Remaining attendance widgets",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1115,9 +1115,9 @@
     },
     {
       "id": "5029507352-2903216155",
-      "t": "MTNA P2 - Absence widgets",
+      "t": "MTNA Phase 2 - Absence widgets",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1130,9 +1130,9 @@
     },
     {
       "id": "5029507352-2903216228",
-      "t": "MTNA P2 - Off day concept",
+      "t": "MTNA Phase 2 - Off day",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1145,9 +1145,9 @@
     },
     {
       "id": "5029507352-2903213007",
-      "t": "MTNA P2 - Ability to write custom validations on leave application and leave history and cancellation",
+      "t": "MTNA Phase 2 - Custom validations on the leave application and leave history & cancellation pages",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1162,7 +1162,7 @@
       "id": "5029507352-2903213081",
       "t": "MTNA Phase 2 -OT method — whole shift counted as OT",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1175,9 +1175,9 @@
     },
     {
       "id": "5029507352-2903215984",
-      "t": "MTNA P2 - Apply Pattern — block the run on pending approvals, and tell the admin why",
+      "t": "MTNA Phase 2 - Apply Pattern - block the run on pending approvals, and tell the admin why",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1190,7 +1190,7 @@
     },
     {
       "id": "5029507352-2912036930",
-      "t": "[GN] Benefit - Employee Loan Request Integration with Sampath Bank (Script‑Level Implementation)",
+      "t": "[GN] Benefit - Employee Loan Request Integration with Sampath Bank",
       "d": "",
       "s": "now",
       "p": "Pay",
@@ -1222,7 +1222,7 @@
       "id": "5029507352-2912111612",
       "t": "Tech Debt - Error Handling Framework Integration for Mobile App",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1237,7 +1237,7 @@
       "id": "5029507352-2912111878",
       "t": "Mobile - Real-Time Notification Loading Improvement",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1282,7 +1282,7 @@
       "id": "5029507352-2910675881",
       "t": "QA - MTNA - Manual Regression Testing (Automation Gap Validation, UI/UX Testing and Test Suite Updates)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1297,7 +1297,7 @@
       "id": "5029507352-2910675900",
       "t": "QA - Performance Testing - Performance Testing for PIT (Rough Estimate)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1357,7 +1357,7 @@
       "id": "5029507352-2910675868",
       "t": "QA - Performance Testing - Performance Testing for PMS (Rough Estimate)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1372,7 +1372,7 @@
       "id": "5029507352-2910675902",
       "t": "QA - Test Automation - PIT Allocation-Playwright",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1387,7 +1387,7 @@
       "id": "5029507352-2910675867",
       "t": "QA - Test Automation - Test Automation for Multishift -Playwright",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1432,7 +1432,7 @@
       "id": "5029507352-2910684689",
       "t": "QA - Performance Testing - Performance Testing for MTNA (Rough Estimate)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1475,16 +1475,16 @@
     },
     {
       "id": "5029507352-2910326926",
-      "t": "Mobile - AI Insights Attachment Handling",
+      "t": "Mobile – AI Insights Attachment Handling",
       "d": "Spilled Item",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
       "detail": {
         "captured": "2026-11-17",
         "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910326926",
-        "ado": "",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170666",
         "thesis": ""
       }
     },
@@ -1522,7 +1522,7 @@
       "id": "5029507352-2910672985",
       "t": "[Product Tech Debt] - Web.Config Encryption",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1550,9 +1550,9 @@
     },
     {
       "id": "5029507352-2910673041",
-      "t": "[Architects Tech Debt] - Lexi mobile | Research and migrate the manual agent router to a framework-based orchestration",
+      "t": "[Architects Tech Debt] - Lexi mobile | Research and migrate the manual agent router to a framework-based orchestration (POC+Dev)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1627,7 +1627,7 @@
       "id": "5029507352-2910670414",
       "t": "[Product Tech Debt] - Removing of Telerik and Align to PHR-X UI Framework",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1657,7 +1657,7 @@
       "id": "5029507352-2910678777",
       "t": "WAF_ANALYSIS | EHRM & JobPortal | Parameter values URL-encoded twice (double encoding)",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1672,7 +1672,7 @@
       "id": "5029507352-2910678856",
       "t": "EHRM | Request bodies the WAF parser cannot read",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1687,7 +1687,7 @@
       "id": "5029507352-2910678857",
       "t": "WAF_ANALYSIS | Payload Size cannot be handled by WAF",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1702,7 +1702,7 @@
       "id": "5029507352-2910678722",
       "t": "WAF_ANALYSIS | Mobile | Mobile HTTP client sends no User-Agent",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1717,7 +1717,7 @@
       "id": "5029507352-2910673375",
       "t": "WAF_ANALYSIS | Mobile | KillMobileToken — argument named session_id with no Referer",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1732,7 +1732,7 @@
       "id": "5029507352-2910673376",
       "t": "WAF-ANALYSIS | Path Traversal Fix throughout Application",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1747,7 +1747,7 @@
       "id": "5029507352-2910673355",
       "t": "WAF_ANALYSIS | Mobile | Client-supplied URLs in request parameters",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1762,7 +1762,7 @@
       "id": "5029507352-2910678723",
       "t": "WAF-ANALYSIS | Cookie-Consent Fix",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1777,7 +1777,7 @@
       "id": "5029507352-2910678858",
       "t": "WAF_ANALYSIS | CMS | getDigestForUrl signs any caller-supplied query string",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1792,7 +1792,7 @@
       "id": "5029507352-2910673356",
       "t": "WAF_ANALYSIS | JobPortal | Whole application sent as a JSON string in objData",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1805,7 +1805,7 @@
     },
     {
       "id": "5029507352-2912445029",
-      "t": "HBS | Internal System Integration",
+      "t": "HBS | Internal System Integration - 26R3",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -1822,7 +1822,7 @@
       "id": "5029507352-2903132790",
       "t": "Mobile - Self and Team Shift Adjustment",
       "d": "",
-      "s": "now",
+      "s": "later",
       "p": "HR",
       "pl": "Delight",
       "pub": false,
@@ -1880,7 +1880,7 @@
     },
     {
       "id": "5029507352-2906911983",
-      "t": "Lexi Mobile - GPT Model Upgrade",
+      "t": "Lexi Mobile – GPT Model Upgrade",
       "d": "",
       "s": "now",
       "p": "HR",
@@ -1906,6 +1906,576 @@
         "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2771737278",
         "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/141763",
         "thesis": "<p><strong>Brief:</strong> ESM module has \"<strong>administrator</strong>\" user capabilities which supports certain functions. In the \"<strong>KeyBase</strong>\" authentication type which supports SSO does not allow the user administrator to login. Whoever the user tries to login to PeoplesHR using SSO should have configured credentials with 3rd party providers like Azure, Google. OpenID etc.</p><p>We need to enable and option to give the \"administrator\" user privileges to KeyBase mode.</p><p><strong>Risks of Deferring</strong></p><ul><li><strong>System Stability Risk</strong> – N/A</li><li><strong>Security Risk</strong> – N/A</li><li><strong>Delivery Velocity Risk</strong> – Implementation teams need to spend more time setting up the alternative environment to be able to do the needed system configurations.</li><li><strong>Scalability Risk</strong> – SSO Implementation becomes a nightmare</li><li><strong>Compliance / Audit Risk</strong> – SLA</li></ul><p><strong>Value Score</strong></p><p><strong>NUMERATOR</strong></p><p><strong>DENOMINATOR</strong></p><p><strong>Other Considerations</strong></p><p>[Dependencies, related PBIs, prior attempts, or anything else relevant.]</p><p>Dimension</p><p>Description</p><p>Score</p><p>Business Risk</p><p>Exposure if left unaddressed (compliance, security, outage potential)</p><p>3</p><p>Customer Impact</p><p>Degree to which the debt is visibly affecting customers</p><p>3</p><p>Engineering Productivity</p><p>How much the debt slows down the team building on top of it</p><p>0</p><p>Future Enablement</p><p>How much fixing this unblocks or simplifies planned future work</p><p>0</p><p>Operational Cost Reduction</p><p>Savings in infra, support, or manual effort once resolved</p><p>5</p><p>Frequency</p><p>How often this debt is triggered or encountered in practice</p><p>4</p><p><strong>Value Sum</strong></p><p>15</p><p>Effort Level</p><p>Score</p><p>Small / Medium / Large</p><p>2</p><p>🎯 Total Score 15 ÷ 2 = <strong>7.5</strong></p>"
+      }
+    },
+    {
+      "id": "5029507352-2879326967",
+      "t": "PIT: Web Widget for SSHR: To know the next shifts and table information",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-10-13",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2879326967",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170975",
+        "thesis": "<h5>Problem Space</h5><p>Shift and table allocations for employees are managed through the <strong>Workforce Capability Assignment (WCA)</strong> module. Self-service (SSHR) users can currently see their WCA assigned shifts and allocated table details only through the mobile app widget; the web widgets offer no way to view them. Employees who don’t use the mobile app, or who mainly work on the web portal, therefore have reduced visibility of their work schedule and must switch channels to find out when and where they are working.</p><p>This also goes against the agreed product direction that new self-service capabilities should be delivered on both mobile and web widgets. Offering WCA information only on mobile creates inconsistency between the two channels and an uneven experience depending on the device the employee uses.</p><p>This is not a blocker, since the same information is available in the mobile app. However, it is a gap in convenience and consistency that will grow as more WCA and self-service features are delivered on mobile only.</p><h5>Solution Scope</h5><p>Introduce a <strong>WCA Assigned Shifts &amp; Table Allocation</strong> widget for the SSHR web dashboard, matching the existing WCA mobile widget in capability.</p><p>The web widget should read directly from the WCA module and reuse the same data source, business rules and services as the mobile widget rather than building a separate implementation. That way both channels always reflect the same WCA allocations, and future WCA changes only need to be made once. Delivering it also restores parity between mobile and web for this capability.</p><h5>Solution List</h5><ul><li>SSHR web widget showing the employee’s WCA assigned shift and allocated table details</li><li>Same WCA data fields and business rules as the existing mobile widget</li><li>Current day view with navigation to upcoming and previous days</li><li>Clear display of non-working states such as off days, holidays, leave and no WCA allocation</li><li>WCA shift and table reallocations reflected in the widget as soon as they are made</li><li>Widget enablement and configuration through the existing SSHR widget settings</li><li>Access limited to the logged-in employee’s own WCA allocations</li><li>Responsive layout that fits the SSHR web dashboard alongside existing widgets</li><li>Shared WCA service layer for the mobile and web widgets to keep them consistent</li></ul>"
+      }
+    },
+    {
+      "id": "5029507352-2906927419",
+      "t": "PIT: Assign multiple roles for same employee",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-12",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2906927419",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170921",
+        "thesis": "<h5>Problem Space</h5><p>In the <strong>Workforce Capability Assignment (WCA)</strong> module, each employee holds a single <strong>Role</strong> on the <strong>Industrial Skills &amp; Assessment</strong> tab in EIM, picked from the Industrial Roles defined in EIM Administration (Dealer, Dealer Reliever, Pit Supervisor, Pit Supervisor Reliever). The Allocation Model builds role vacancies from each table's per-role counts and considers an employee only for vacancies that match that one role. The same role carries the employee's <strong>Seating Needed</strong> setting and decides whether the Consecutive-Day Allocation rule applies. In Daily Operations, the candidate list used for sick-call cover, manual replacement and re-run picks presents candidates for the vacancy's role only.</p><p>Table-games staff are cross-trained. A Dealer often relieves, a Dealer Reliever often deals, and a Pit Supervisor may step in as Pit Supervisor Reliever or open a table on a busy night. In a typical layout of 4 pits with 4 tables each, one work area needs 16 Dealers, 4 Dealer Relievers, 4 Pit Supervisors and 1 Pit Supervisor Reliever on every shift: 25 role vacancies per shift, or 75 a day across the three shift categories. LaVie (around 1,582 employees in total) raised multi-role assignment as a requirement during discovery. Its sick calls arrive as late as 2 hours before a shift, VIP salon bookings reach operations only 3 days to 1 week ahead, and daily allocation is still prepared by hand the day before.</p><p>Because the system knows only one role per person, the following happens:</p><ul><li>A Dealer Reliever calls in sick and the 4 tables in that pit run without break cover. Dealers who are qualified to relieve are in the spare pool, but neither the allocation run nor the Daily Operations candidate list offers them.</li><li>The engine leaves the vacancy unfilled and reports it in the <strong>Unallocated / Tablewise-Unallocation</strong> list and the understaffed clusters, even though a qualified person is working that shift. On the day, Daily Operations shows it as a red gap that the operator has to fill close to shift start.</li><li>To work around it, the planner changes the employee's Role in EIM before the run and changes it back afterwards. Each change goes through the EIM approval comparison, applies to every date rather than one shift, brings the new role's seating and consecutive-day behavior with it, and leaves an audit trail in which the employee's real role keeps flipping. If the role is not changed back, the employee is left out of their normal role in the next run.</li><li>The engine's strategy of placing the least-flexible employees first and keeping multi-skilled people as spares sees flexibility in skills only, so it cannot hold back a dual-role employee for the vacancy that is hardest to fill.</li></ul><p>Existing features do not cover this. The Industrial Role definition sets how many tables, pits and workstations a role covers when the employee works as Neutral, Reliever or Spare, and the <strong>Is Reliever</strong> and <strong>Is Spare</strong> flags on the employee describe how a person works within their one role. Neither lets a person hold a second role. Employee Attributes UAC 8.1 states that a single role is assignable per employee, while certificates and shift eligibility are already multi-valued. Role is the one remaining single-valued gate in the matching rules.</p><p>As table counts and short-notice changes grow, workforce planners and pit operators need each employee's full set of roles recorded once, so that the allocation engine and Daily Operations can fill any vacancy from qualified people already on shift, without changing master data every day.</p><h5>Solution Scope</h5><p>Extend the delivered <strong>Employee Attributes</strong> role assignment in Workforce Capability Assignment into a <strong>Multi-Role Assignment</strong> capability, so that an employee can hold more than one eligible industrial role, with one marked as primary. The <strong>Allocation Model</strong> and <strong>Daily Operations</strong> then place the employee in any role they hold, one role per shift, and every allocation record shows the role actually worked.</p><p>The existing Role field on the <strong>Industrial Skills &amp; Assessment</strong> tab should be extended rather than building a separate role screen. Reuse the <strong>Industrial Roles</strong> list with its capacity and Consecutive-Day Allocation settings, the EIM approval comparison and audit trail, the Allocation Model matching rules (skill, proficiency, gender, seating, certificate, cluster), the spare pool, and the Daily Operations candidate list. The matching rules stay the same; only the role check changes from \"the employee's role\" to \"a role the employee holds\". An employee must never be placed in a role they do not hold, never be counted in two roles in the same shift, and existing single-role employees must get the same allocation results after the change.</p><p>Confirm early:</p><ul><li>Whether an employee performs only one role per shift, or whether some roles can be combined in one shift (for example, a Pit Supervisor also covering as Pit Supervisor Reliever)</li><li>Whether the engine fills primary-role vacancies first and uses secondary roles only in the gap-fill repair pass, or treats all held roles equally</li><li>Whether Seating Needed and Is Spare are set per role or stay per employee</li><li>Whether secondary roles need effective dates (trainees, temporary cover) or a cap on secondary-role shifts per period</li><li>Whether working in a higher role, such as a Dealer acting as Pit Supervisor, triggers an acting allowance in payroll; this is out of scope unless confirmed</li><li>Whether Pit Manager is in scope as an allocatable role</li></ul><p>The capability should work with related items:</p><ul><li>Employee Attributes: source of the role set, Seating Needed and Allocation Eligibility</li><li>Allocation Model: role vacancies, matching, allocation strategy and spare pool</li><li>Daily Operations: candidate list, sick-call cover, swaps, status cards and briefing sheet</li><li>Floor Plan grouping: the clusters that bound where coverage roles can work</li><li>Industrial Roles in EIM Administration: capacity and Consecutive-Day Allocation per role</li></ul><h5>Solution List</h5><ul><li>Multi-select Eligible Roles field on the Industrial Skills &amp; Assessment tab, replacing the single Role dropdown, with roles picked only from Active Industrial Roles</li><li>Primary Role marker, exactly one per employee whenever a role is held, used as the default role in reports and as the engine's first choice</li><li>Optional preference order for secondary roles, used as a tie-breaker when an employee qualifies for more than one open vacancy</li><li>Per-role attributes held against each employee role, including Seating Needed (Yes/No, default No), replacing the single employee-level value</li><li>Optional From and To dates per secondary role for trainees and temporary cover, with expired roles ignored by the engine</li><li>Save validation: no duplicate role, exactly one primary role, at least one role when Allocation Eligibility is On, and a warning when a removed role has future allocations</li><li>Migration of existing employees with their current role set as Primary Role and their current Seating Needed value carried over, giving unchanged allocation results</li><li>Business-unit setting to turn multi-role allocation On or Off, default Off, so current behavior stays unchanged until enabled</li><li>Allocation Model role check (Dealer and coverage-role matching) that accepts any role the employee holds, with all other matching checks unchanged</li><li>One role per employee per shift, so an employee placed in one role is removed from the pool for every other role in that shift</li><li>Primary-role-first ordering, with secondary roles used to fill remaining vacancies in the gap-fill repair pass, and role flexibility counted alongside skills in the least-flexible-first strategy</li><li>Consecutive-Day Allocation rule applied to the role performed in each shift, using that role's toggle</li><li>Spare pool showing every role each spare can cover</li><li>Daily Operations candidate list including spares who hold the vacancy's role as a secondary role, labelled Primary or Secondary, with primary-role holders ranked first</li><li>Sick-call cover, table swap and shift swap validation against the role the employee will perform</li><li>Role performed stored on every allocation record and shown on the coverage grid, By Employee view, briefing sheet, On-Leave list and allocation reports</li><li>Bulk assignment of eligible roles and primary role through a downloadable template, with row-level validation, a downloadable error file and re-upload of failed rows</li><li>Role coverage report per floor, segment and shift showing primary holders, secondary holders and vacancies filled by secondary-role holders</li><li>Employee-wise report of shifts worked per role over a period, for fairness review and any acting allowance decision</li><li>Eligible role changes captured in the existing EIM approval comparison and audit trail with user, date and time, and previous and new role set</li><li>Regression and run-time testing of a full allocation run with the largest table-games client's data, confirming that single-role employees get the same results as before</li></ul>"
+      }
+    },
+    {
+      "id": "5029507352-2916370501",
+      "t": "Tech Debt - Remove the job Serveer (Scoping Only)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370501",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170922",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916370506",
+      "t": "Tech Debt - MCP Server Exposing PeoplesHR Views for AI-Powered Analytics (AI Insights Views)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370506",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170942",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916370480",
+      "t": "Tech Debt - Multi country payroll - single instance",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370480",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170941",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916370481",
+      "t": "Tech Debt - Bring GOU payroll distributed architecture to standard product (Scoping only)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370481",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170938",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2919862267",
+      "t": "Tech Debt - PHR-UI NuGet Package Integration & Frontend Framework Version Control",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2919862267",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/154211",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927053220",
+      "t": "PMS Revamp - Assessment Impersonation by HR Admin",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927053220",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170780",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049086",
+      "t": "[Product Tech Debt] – Android: mark WiFi hardware as optional in the manifest (Google Play hardware feature check)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049086",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170895",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049087",
+      "t": "Tech Debt - Sonarqube | HTML Semantic Tag Compliance Enhancement",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049087",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170994",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049088",
+      "t": "[GN] NFR Validation for Prioritised Areas",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049088",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/108628",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049089",
+      "t": "[Product Tech Debt] – Android: enable R8 code optimization and obfuscation for the Google Play DEX requirement (due Feb 2027)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049089",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170896",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049158",
+      "t": "Tech Debt - Encrypt employee login credentials (database and transit)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049158",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170948",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049159",
+      "t": "[TNA] Punches Within a Minute – Keep Punches to the Second and Resolve Same-Minute Punches",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049159",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170909",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049090",
+      "t": "Tech Debt - WAF enablement - Prevention mode",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049090",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170929",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2927049091",
+      "t": "Tech Debt - Payroll AI Agent - Fully agentic HRO (Scoping only)",
+      "d": "",
+      "s": "now",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2927049091",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170936",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910311410",
+      "t": "MTNA Phase 2 - Late scenarios like late covering and interdependancies",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910311410",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169756",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910311480",
+      "t": "MTNA Phase 2 - Leave rules expressed in days, re-evaluated for multishift",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910311480",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169767",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910311518",
+      "t": "MTNA Phase 2 - [Mobile] Native page- Attendance Schedule view-only",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910311518",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169768",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910311551",
+      "t": "MTNA Phase 2 - Employment date boundaries end to end — join, resignation and retirement across attendance, absence and payroll",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910311551",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169772",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910313964",
+      "t": "MTNA Phase 2 - Short leave, Short leave type, short leave types and groups",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910313964",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169746",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910342048",
+      "t": "MTNA Phase 2 - Rest day consideration in the day relationship engine",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910342048",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169758",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910342149",
+      "t": "MTNA Phase 2 - Employee matrix — hide select-all checkboxes until the grid loads",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910342149",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169770",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910342190",
+      "t": "MTNA Phase 2 - All schedule changes must trigger attendance recalculation",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910342190",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169760",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910342217",
+      "t": "MTNA Phase 2 - [Web/ Mobile] Check in/out widget pending approval workflow alert for approver",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910342217",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169771",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910342219",
+      "t": "MTNA Phase 2 - Employee-day status in the scheduling details panel",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910342219",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169754",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2910342238",
+      "t": "MTNA Phase 2 - [Mobile] Native page - Overtime application on mobile",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "2026-11-17",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2910342238",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/169769",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2913453112",
+      "t": "[GN] PAY - Multi Country Payroll Processing in a single instance",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2913453112",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/97593",
+        "thesis": "<h5>Problem Space</h5><p>PeoplesHR can run payroll for more than one country in a single system instance and database, delivered as <strong>Multi-Country Payroll Processing in a Single Instance</strong> (Feature 97593). Each country is set up as its own security group in the Advanced Security Module, with a pay group created against each security group. The pay group holds the country's base currency (Company Currency), pay frequency, process year and taxes, and can have Enable Multiple Currency Mode turned on. Country rules are attached through the formula names on pay items and tax definitions. This is how the Philippines localization runs its withholding tax, SSS, PhilHealth and Pag-IBIG calculations without product code (MBB-PAY-VAR-153). One user can be given all the security groups through the custom capability option and see every country's pay groups. The requirements document for Feature 97593 (V1.0, March 2026) sets out 11 user stories for a Global Payroll Admin and Entity Payroll Admins. They cover one instance and database, each country's statutory rules and reports, one entity per employee, movement between entities, one base currency per country, role-based access, adding a country without affecting existing data, and a global payroll summary that never adds different currencies together.</p><p>The capability has not been signed off as stable. More than 30 test cases tagged Multi-Country were written for 25R3 across Sri Lanka, the Philippines and Indonesia, covering APIT and Stamp Duty, Philippine withholding tax and 13th month pay, and Indonesian gross and gross-up tax. All are still in Design state and none is automated. Several list the steps but no expected result, among them the only test of moving an employee to another country's security group (120823), and one Indonesia case is titled for a Philippine employee (119042). The cases check each country's calculations on their own, not what happens when the three countries run side by side on shared master data. There is no functional specification, behavior description, configuration guide or list of limitations for running countries together, so BAs and consultants depend on developers to explain how a multi-country client should be set up. At the same time, one instance across countries is presented to prospects as a strength of the product. Jubilant (onboarding in Bangladesh, with Sri Lanka to follow) and Manpower Philippines (payroll in the Philippines, India and Singapore) are among the organizations considering it.</p><p>The <strong>Payroll Behaviour Brief</strong>, read from code and not yet verified, describes behavior that would let one country affect another in a shared instance:</p><ul><li>Some settings apply to the whole instance, not to a pay group. The calculation engine is chosen per tenant. Tenant-owned procedures such as SPCALLINITALISEPAYPROCESS and SPCALLAFTERPROCESS run for every pay group. A system parameter with no value for the pay group falls back to one global value. A tax annualization design already notes two system parameters that must be set to false for a Sri Lanka base, so a value set for one country can apply to another without anyone noticing.</li><li>With multi-currency on, a run is blocked while any currency used on any employee's pay item, in any pay group, has no rate for the pay group being processed (MBB-PAY-BEH-163, MBB-PAY-BEH-401). An Indonesian employee's IDR allowance could therefore stop a Sri Lanka run. Where the rate for the target currency is missing, it is taken as 1 and the amount is left unconverted without an error (MBB-PAY-BEH-162).</li><li>Tax years differ. Sri Lanka's Year of Assessment runs from April to March, while the Philippines and Indonesia use the calendar year. An employee moved from the Philippines to Sri Lanka in August needs Philippine annualization up to the last working day, a Sri Lanka tax position that starts part-way through the Year of Assessment, and new contributions, bank details and loan recovery. The transfer handling found in the knowledge base, Indonesian annualization for moves between companies in the same group (Feature 114390), covers moves within Indonesia only.</li><li>Reports, payslips, bank files and GL postings are run per pay group, but no one has checked that every one of them filters by pay group, so that no other country's employees or currencies appear.</li></ul><p>If any of these holds, the result is a wrong tax or contribution for a whole country, a payroll run blocked by another country's data, a transferred employee paid twice or not at all, or a statutory report or bank file that carries another country's employees. These would be found only after the run, by the client or at the statutory filing deadline, and would have to be fixed by developers while the client waits.</p><p>Existing testing and checks do not close this. The localization test cases check one country at a time, and the Behaviour Brief itself was read from a single Philippines development database. Enable Multiple Currency Mode handles several currencies inside one pay group, not several countries in one instance. The proposed Annual Monthly Tax Validation and Payroll Output Validation &amp; Reconciliation would check one pay group's results against its own reports and inputs. Neither checks that countries stay apart.</p><p>As more groups run entities in several countries on one instance, and the product continues to be offered that way, payroll teams, BAs and consultants need the multi-country capability reviewed, documented and tested end to end for at least Sri Lanka, the Philippines and Indonesia. Each country's rules must apply on their own from shared master data, every gap must be logged and fixed, and QA must sign off before the capability is treated as stable.</p><h5>Solution Scope</h5><p>Validate and stabilize the delivered <strong>Multi-Country Payroll Processing in a Single Instance</strong> capability (Feature 97593). The work has five parts: a code and configuration review, complete documentation, a structured test plan, end-to-end testing with mock data for Sri Lanka, the Philippines and Indonesia, and logging and fixing every issue found before QA sign-off. This is a review and correction of delivered functionality rather than a new build. New development is limited to Feature 97593 requirements that the review finds missing. At the end, one instance processes each country on its own while sharing master data, the behavior is written down, and BAs and consultants can set up and explain a multi-country client without developer help.</p><p>The existing Feature 97593 material should be extended rather than written again. The parts to reuse are:</p><ul><li>the requirements document V1.0 and its 11 user stories, used as the acceptance baseline for the specification and the test plan</li><li>the test design (one security group and pay group per country, with and without multi-currency) and the Multi-Country test cases in Azure DevOps, completed and extended rather than rewritten</li><li>the Payroll Behaviour Brief, whose statements on pay groups, exchange rates, calculation engines and tenant procedures give the walkthrough its starting list, with each statement checked and moved to Verified or Disputed</li><li>the base Payroll user guide and the Philippines, Sri Lanka and Indonesia user guides, referenced from the configuration guide instead of repeated</li></ul><p>The review and testing must never change processed or locked periods of any client, never use client production data, and never add amounts in different currencies into one total.</p><p>Several points should be confirmed early, none of them yet confirmed:</p><ul><li>What \"multiple countries in a single payroll run\" means. Today each country has its own pay group, and a run is per pay group. This thesis reads the requirement as every country processed in the same pay cycle in one instance, each in its own pay group with its own results. One pay group holding employees of several countries would conflict with one base currency per entity (User Story 8).</li><li>What an entity is for Feature 97593: a pay group, a company in the hierarchy or a security group. User Story 4 allows only one entity per employee.</li><li>Which settings are instance-wide and which can be set per country. The candidates are the calculation engine, tenant procedures, system parameters, exchange rates, holiday Calendar Groups and Report Navigator reports. Pay periods already come from each pay group's own schedule.</li><li>Whether the exchange rate check really reads pay items in every pay group (MBB-PAY-BEH-163, MBB-PAY-BEH-401), and whether an unconverted amount can reach a payslip or bank file (MBB-PAY-BEH-162).</li><li>How a move between countries is recorded (ELC or EIM, both of which Feature 114390 allows within Indonesia). Also how final tax in the leaving country and the starting position in the new one are handled, and whether a gap here is fixed in this item or raised as a separate feature.</li><li>Whether an existing report meets the global payroll summary in User Story 11, or it is new development to be scoped separately.</li><li>Whether Entity Payroll Admin access is enforced only through security groups, and whether Report Navigator, the Payroll Dashboard and exports respect it.</li><li>That the test database is at the current release, since the Behaviour Brief notes the instance it read may not be a current restore.</li><li>Which clients run, or plan to run, more than one country in one instance, so the mock data reflects real volumes.</li></ul><p>The capability should work with related items:</p><ul><li>Stamp Duty in Local Currency for Multi-Currency Payroll covers several currencies inside one Sri Lanka pay group. Its base-currency setting on the tax definition is included in the test plan, to confirm it still holds when other countries share the instance.</li><li>Arrears Calculation &amp; Country Tax Treatment needs to know each employee's country for its country profile. The review's list of where the system decides or assumes the country is its input.</li><li>Annual Monthly Tax Summary &amp; Employee Tax Breakdown and Annual Monthly Tax Validation, once delivered, are used to validate each country's tax results for its own tax year, with a validation profile set up for each of the three test countries.</li><li>Payroll Output Validation &amp; Reconciliation checks each pay group's outputs after the run. A check that no employee appears in two countries' outputs in the same period can be added there.</li><li>Payroll Summary Report has its company selection confirmed, so it never combines countries or currencies.</li></ul><h5>Solution List</h5><ul><li>Code and configuration walkthrough of the salary, external payment, final payment and back-dated tax runs, listing every place where the country is decided or assumed and every setting that applies to the whole instance rather than a pay group</li><li>Verification of the Payroll Behaviour Brief statements that bear on pay group separation, including MBB-PAY-BEH-162, MBB-PAY-BEH-163 and MBB-PAY-BEH-401, with each moved to Verified or Disputed</li><li>Agreed definitions of entity, country and payroll run for multi-country processing, recorded in the functional specification</li><li>Functional specification built on the Feature 97593 requirements, stating for each of the 11 user stories what the delivered system does, what it does not do, and the gap</li><li>System behavior document explaining how one instance processes several countries, covering security groups, pay groups, base currency, pay items and taxes with country formulas, system parameters, exchange rates, calendars, reports, bank files and GL posting, and showing what is shared and what is separate</li><li>Configuration guide for setting up a multi-country client step by step, from security groups and pay groups to taxes, statutory contributions, system parameter values per pay group, calendars and reports, in the hSenid documentation standard and linked to the country user guides</li><li>Limitations and known issues register listing each limitation, its effect, the workaround and the fix or decision, kept up to date through testing</li><li>Test plan covering, for each country, setup, salary and external payment runs, final pay, tax and statutory contributions, and annualization at that country's year end</li><li>Separation scenarios confirming that one country's settings, missing exchange rates, rollback or reprocess never change or block another country's run</li><li>Transfer scenarios between countries part-way through a tax year, including a Philippines to Sri Lanka move across different tax years, covering exit and entry dates, final tax in the leaving country, the starting tax position in the new country, contributions, loans and bank details, with earlier results unchanged</li><li>Completion of the existing Multi-Country test cases with expected results, correction of mis-titled cases such as 119042, and new cases for every gap in the plan</li><li>Mock data set for Sri Lanka, the Philippines and Indonesia in one test database at the current release, with shared master data, single-currency and multi-currency employees, joiners, leavers and transfers</li><li>End-to-end test runs for all three countries in the same pay cycle, each processed on its own in the one instance</li><li>Result validation for each country against expected figures prepared independently, including statutory reports such as the APIT returns and Stamp Duty for Sri Lanka, 1601-C and the SSS, PhilHealth and Pag-IBIG reports for the Philippines, and the A1 and BPJS reports for Indonesia, and, once delivered, the Annual Monthly Tax Summary for each country's tax year</li><li>Separation check of reports, payslips, bank files, GL posting and exports, confirming each holds only the selected country's employees, with amounts in that country's base currency</li><li>Access check confirming Entity Payroll Admins see and process only their country's pay groups, employees and reports, and Global Payroll Admins see every country</li><li>Consolidated payroll view grouped by country and entity in each base currency, with no cross-currency totals and any converted view labeled with its rates, confirmed against an existing report or logged as a gap</li><li>Issue log in Azure DevOps for every functional issue, misalignment and documentation gap found, with severity, owner and the linked test case, and each fix retested</li><li>Regression testing after fixes of single-country tenants, multi-currency pay groups including the Stamp Duty base-currency setting, and both calculation engines</li><li>QA sign-off criteria agreed before testing starts: every planned scenario run, no open critical or high issues, and every remaining limitation documented and accepted by the Product Owner</li><li>Automation of the core per-country, separation and transfer scenarios for regression in later releases</li><li>BA and consultant guide summarizing how multi-country payroll works, how to set up a client, the limitations, and answers to common client questions</li></ul>"
+      }
+    },
+    {
+      "id": "5029507352-2916368881",
+      "t": "Tech Debt - Nomix platform for client implementation configurations (Scoping only)",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916368881",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170931",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916368883",
+      "t": "Tech Debt - Multi-level security architecture (SAST, scans, perf tests, OWASP, SOC)",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916368883",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170943",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916368884",
+      "t": "Tech Debt - GitHub Advanced Security for Azure DevOps (CodeQL)",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916368884",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170950",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916368885",
+      "t": "Tech Debt - Semgrep evaluation for AI-generated code",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916368885",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170951",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916368933",
+      "t": "Tech Debt - ZAP security scanning",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916368933",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170949",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916370477",
+      "t": "Tech Debt - Move remaining modules .NET Framework → .NET Core (incremental, mainline only)",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370477",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170924",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916370509",
+      "t": "Tech Debt - Governed read-only MCP server to PHR DB for support troubleshooting",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370509",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170946",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916370510",
+      "t": "Tech Debt - SRE monitoring, alerting and observability improvements",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916370510",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170944",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2916398714",
+      "t": "Tech Debt - Wazuh",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2916398714",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170955",
+        "thesis": ""
+      }
+    },
+    {
+      "id": "5029507352-2919867114",
+      "t": "PHR-X modules (WCA, PMS, MTNA) | Middleware plugins | Enable QueryStringModule and SecureMenuModule and smoke test",
+      "d": "",
+      "s": "later",
+      "p": "HR",
+      "pl": "Delight",
+      "pub": false,
+      "detail": {
+        "captured": "",
+        "monday": "https://peopleshr-squad.monday.com/boards/5029507352/pulses/2919867114",
+        "ado": "https://dev.azure.com/PeoplesHR/HRM/_workitems/edit/170884",
+        "thesis": ""
       }
     }
   ],
